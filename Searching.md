@@ -1,0 +1,1 @@
+The searching function seems to be giving me the most problem, right now I can return a node object from a search field. However, when trying to display it I encounter some difficulties. I tried to write to a file and then read from that file. Seems to work but the error is that it reads the value of the previous search. The first search is also, always blank. 
