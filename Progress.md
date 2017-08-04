@@ -1,0 +1,1 @@
+I have added bootstrap to the HTML file and now when you set the priority of a problem to 1, it will e-mail you with the notification. Still having issues with the searching function, however I decided to keep popotojs for the searching feature.  
